@@ -1,4 +1,4 @@
-<u>* TABLA VIAJES: Crear BIT en viaje para ver si un viaje llego o no (0 si no llego, 1 si llego) (MATILUCHO)</u>
+* <strike>TABLA VIAJES: Crear BIT en viaje para ver si un viaje llego o no (0 si no llego, 1 si llego) (MATILUCHO)</strike>
 * REGISTRO LLEGADA: Ese bit se setea por default en 0, y se cambia a 1 cuando se registra una llegada (IARA)
 * REGISTRO LLEGADA: Se chequea que esté en 1 o en 0 para ver si se puede registrar que llegó la aeronave (si está en 1, no se puede registrar, si está en 0 sí)(IARA)
 * COMPRA: Chequeo del bit porque si el viaje ya llego no se puede hacer una compra sobre el mismo (MATILUCHO)
